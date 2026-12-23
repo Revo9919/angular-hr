@@ -1,0 +1,25 @@
+form {
+  max-width: 400px;
+  margin-top: 24px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink-secondary);
+}
+
+input {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  border: 1px solid #8a928d;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}

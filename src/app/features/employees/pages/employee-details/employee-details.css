@@ -1,0 +1,14 @@
+dl {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 12px 0;
+  margin: 24px 0 32px;
+}
+
+dt {
+  color: var(--ink-secondary);
+}
+
+dd {
+  margin: 0;
+}

@@ -1,0 +1,17 @@
+<h1>Add employee</h1>
+
+<form #form="ngForm" (ngSubmit)="save()">
+  <label for="name">Name</label>
+  <input id="name" name="name" [(ngModel)]="name" required pattern=".*\S.*" autocomplete="off" />
+
+  <label for="department">Department</label>
+  <input id="department" name="department" [(ngModel)]="department" required pattern=".*\S.*" />
+
+  <label for="role">Role</label>
+  <input id="role" name="role" [(ngModel)]="role" required pattern=".*\S.*" />
+
+  <div class="actions">
+    <button class="button primary" type="submit" [disabled]="form.invalid">Save</button>
+    <a class="button" routerLink="/employees">Cancel</a>
+  </div>
+</form>

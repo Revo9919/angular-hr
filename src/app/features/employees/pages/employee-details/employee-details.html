@@ -1,0 +1,16 @@
+@if (employee) {
+  <h1>{{ employee.name }}</h1>
+  <dl>
+    <dt>Department</dt>
+    <dd>{{ employee.department }}</dd>
+    <dt>Role</dt>
+    <dd>{{ employee.role }}</dd>
+    <dt>Employee ID</dt>
+    <dd>{{ employee.id }}</dd>
+  </dl>
+} @else {
+  <h1>Employee not found</h1>
+  <p>The list resets when the page is reloaded, so an employee you added may be gone.</p>
+}
+
+<a routerLink="/employees">Back to employees</a>
